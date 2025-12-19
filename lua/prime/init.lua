@@ -1,0 +1,11 @@
+require("prime.set")
+require("prime.remap")
+require("prime.packer")
+vim.opt.completeopt = { "menu", "menuone", "noselect" }
+vim.cmd("colorscheme rose-pine-moon")
+require("prime.harpoon")
+require("prime.lsp")
+require("prime.cmp")
+require("prime.keymaps")
+require("prime.telescope")
+-- require("prime.treesitter")

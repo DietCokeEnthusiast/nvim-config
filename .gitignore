@@ -1,0 +1,8 @@
+# Neovim cache & plugins
+.netrwhist
+plugin/
+packer_compiled.lua
+
+# OS junk
+.DS_Store
+Thumbs.db
